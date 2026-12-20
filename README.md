@@ -8,6 +8,12 @@ These days I’m pursuing a **dual MS in Business Analytics & AI and MBA at UT D
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-65549c?style=flat-square)](https://www.linkedin.com/in/indra-e/)  [![GitHub](https://img.shields.io/badge/GitHub-ina--indra-383050?style=flat-square)](https://github.com/ina-indra)
 
+## 🌌 [Starpath · Ad Astra](https://github.com/ina-indra/starpath-ad-astra)
+
+I built this Lovable hackathon prototype to help students try a career before choosing a major. Learners can explore interactive 3D challenges, make decisions and get feedback from an AI mentor. I’m moving the prototype off Lovable and testing how the learning journey works from sign-up to final assessment.
+
+**TypeScript · React · TanStack Start · Supabase**
+
 ## 📦 Which shipments need a second look?
 
 [**IBM Z Datathon · V12 Engines ↗**](https://github.com/Avp-T03y/V12E)
@@ -26,8 +32,9 @@ At LAN of the Comets, 700–800 people showed up and our food line had a problem
 
 ![R](https://img.shields.io/badge/R-BEDBFF?style=flat-square&logo=r&logoColor=253257) ![Python](https://img.shields.io/badge/Python-FFE2AA?style=flat-square&logo=python&logoColor=253257) ![SQL](https://img.shields.io/badge/SQL-CBB9FF?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-FFBDCD?style=flat-square) ![Excel](https://img.shields.io/badge/Excel-99E5CF?style=flat-square)
 
-## 🌱 A game I want to build someday
+## 🌱 Why I started Starpath
 
-Growing up in Mongolia, I wanted to try chemistry and engineering but had limited access to labs. I’d love to build a game where kids can step into a virtual lab, try different careers and choose what to explore next. I want them to have room to change their minds.
+Growing up in Mongolia, I wanted to try chemistry and engineering but had limited access to labs. I’m building a game where kids can step into a virtual lab, try different careers and choose what to explore next. I want them to have room to change their minds.
 
 **If you could try any job for a day, what would you pick?** [Tell me on LinkedIn ↗](https://www.linkedin.com/in/indra-e/)
+
